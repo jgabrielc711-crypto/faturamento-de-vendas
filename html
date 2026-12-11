@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard de Vendas do Supermercado</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Dashboard de Vendas do Supermercado</h1>
+    <p>Análise feita em Python</p>
+  </header>
+
+  <section aria-label="Filtro de filial">
+    <span>Filial:</span>
+    <div id="filtros-filial"></div>
+  </section>
+
+  <main id="dashboard">
+    <section class="cards-kpis">
+      <div class="card">
+        <span>Faturamento</span>
+        <strong id="kpi-faturamento">R$ 0,00</strong>
+      </div>
+      <div class="card">
+        <span>Vendas</span>
+        <strong id="kpi-vendas">0</strong>
+      </div>
+      <div class="card">
+        <span>Itens vendidos</span>
+        <strong id="kpi-itens">0</strong>
+      </div>
+      <div class="card">
+        <span>Ticket médio</span>
+        <strong id="kpi-ticket">R$ 0,00</strong>
+      </div>
+    </section>
+
+    <section class="graficos">
+      <article>
+        <h2>Faturamento por mês</h2>
+        <div id="grafico-mes"></div>
+      </article>
+      <article>
+        <h2>Faturamento por categoria</h2>
+        <div id="grafico-categoria"></div>
+      </article>
+      <article>
+        <h2>Formas de pagamento</h2>
+        <div id="grafico-pagamento"></div>
+      </article>
+      <article>
+        <h2>5 produtos que mais faturam</h2>
+        <div id="grafico-produtos"></div>
+      </article>
+      <article>
+        <h2>Faturamento por dia da semana</h2>
+        <div id="grafico-dia-semana"></div>
+      </article>
+      <article>
+        <h2>Quando mais fatura: dia da semana x hora (R$ mil)</h2>
+        <div id="grafico-heatmap"></div>
+      </article>
+    </section>
+  </main>
+
+  <!-- 1º: Dados globais -->
+  <script src="dados.js"></script>
+  <!-- 2º: Lógica do dashboard -->
+  <script src="script.js"></script>
+</body>
+</html>
